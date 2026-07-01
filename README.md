@@ -1,0 +1,3 @@
+🚗 Car Rental System
+
+The Car Rental System is a simple Java console-based project developed using Object-Oriented Programming concepts. This project allows users to view available cars, rent a car, and return a rented car through an interactive menu. It manages car details, customer information, and rental records efficiently using Java classes and ArrayLists. The main purpose of this project is to understand core Java concepts such as classes, objects, constructors, methods, loops, conditional statements, and exception handling in a real-world application. This project is beginner-friendly and useful for students learning Java development and software project structure.
